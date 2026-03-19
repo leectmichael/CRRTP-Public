@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "name": "Booking – Contractor A",
+    "start": "2026-03-20",
+    "end": "2026-03-22",
+    "progress": 100
+  },
+  {
+    "id": "2",
+    "name": "Booking – Contractor B",
+    "start": "2026-03-21",
+    "end": "2026-03-23",
+    "progress": 100
+  }
+]
